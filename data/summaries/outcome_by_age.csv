@@ -1,0 +1,103 @@
+Animal Type,Intake Age Group,Outcome Group,Visits,Percent
+Bird,Adult (3-8),Adoption,10,33.3
+Bird,Adult (3-8),Euthanasia,11,36.7
+Bird,Adult (3-8),Return to Owner,4,13.3
+Bird,Adult (3-8),Transfer,5,16.7
+Bird,Baby (under 1),Adoption,57,31.1
+Bird,Baby (under 1),Died,14,7.7
+Bird,Baby (under 1),Euthanasia,28,15.3
+Bird,Baby (under 1),Other,4,2.2
+Bird,Baby (under 1),Return to Owner,16,8.7
+Bird,Baby (under 1),Transfer,64,35.0
+Bird,Senior (8+),Adoption,4,30.8
+Bird,Senior (8+),Other,1,7.7
+Bird,Senior (8+),Transfer,8,61.5
+Bird,Young (1-3),Adoption,252,38.7
+Bird,Young (1-3),Died,53,8.1
+Bird,Young (1-3),Euthanasia,116,17.8
+Bird,Young (1-3),Other,8,1.2
+Bird,Young (1-3),Return to Owner,37,5.7
+Bird,Young (1-3),Transfer,185,28.4
+Cat,Adult (3-8),Adoption,2639,44.2
+Cat,Adult (3-8),Died,78,1.3
+Cat,Adult (3-8),Euthanasia,394,6.6
+Cat,Adult (3-8),Other,5,0.1
+Cat,Adult (3-8),Return to Owner,955,16.0
+Cat,Adult (3-8),Transfer,1900,31.8
+Cat,Baby (under 1),Adoption,26129,57.4
+Cat,Baby (under 1),Died,815,1.8
+Cat,Baby (under 1),Euthanasia,1064,2.3
+Cat,Baby (under 1),Other,45,0.1
+Cat,Baby (under 1),Return to Owner,512,1.1
+Cat,Baby (under 1),Transfer,16961,37.3
+Cat,Senior (8+),Adoption,1262,40.3
+Cat,Senior (8+),Died,68,2.2
+Cat,Senior (8+),Euthanasia,439,14.0
+Cat,Senior (8+),Other,3,0.1
+Cat,Senior (8+),Return to Owner,530,16.9
+Cat,Senior (8+),Transfer,826,26.4
+Cat,Unknown,Adoption,1,100.0
+Cat,Young (1-3),Adoption,5402,37.8
+Cat,Young (1-3),Died,201,1.4
+Cat,Young (1-3),Euthanasia,658,4.6
+Cat,Young (1-3),Other,13,0.1
+Cat,Young (1-3),Return to Owner,1109,7.8
+Cat,Young (1-3),Transfer,6890,48.3
+Dog,Adult (3-8),Adoption,7741,38.1
+Dog,Adult (3-8),Died,70,0.3
+Dog,Adult (3-8),Euthanasia,645,3.2
+Dog,Adult (3-8),Other,16,0.1
+Dog,Adult (3-8),Return to Owner,7863,38.7
+Dog,Adult (3-8),Transfer,3987,19.6
+Dog,Baby (under 1),Adoption,19543,62.4
+Dog,Baby (under 1),Died,259,0.8
+Dog,Baby (under 1),Euthanasia,320,1.0
+Dog,Baby (under 1),Other,20,0.1
+Dog,Baby (under 1),Return to Owner,3014,9.6
+Dog,Baby (under 1),Transfer,8172,26.1
+Dog,Senior (8+),Adoption,2100,27.1
+Dog,Senior (8+),Died,69,0.9
+Dog,Senior (8+),Euthanasia,486,6.3
+Dog,Senior (8+),Other,2,0.0
+Dog,Senior (8+),Return to Owner,3735,48.2
+Dog,Senior (8+),Transfer,1361,17.6
+Dog,Unknown,Adoption,2,25.0
+Dog,Unknown,Return to Owner,4,50.0
+Dog,Unknown,Transfer,2,25.0
+Dog,Young (1-3),Adoption,17781,51.4
+Dog,Young (1-3),Died,99,0.3
+Dog,Young (1-3),Euthanasia,736,2.1
+Dog,Young (1-3),Other,32,0.1
+Dog,Young (1-3),Return to Owner,9017,26.1
+Dog,Young (1-3),Transfer,6941,20.1
+Livestock,Adult (3-8),Adoption,1,100.0
+Livestock,Baby (under 1),Adoption,11,57.9
+Livestock,Baby (under 1),Died,1,5.3
+Livestock,Baby (under 1),Euthanasia,2,10.5
+Livestock,Baby (under 1),Return to Owner,3,15.8
+Livestock,Baby (under 1),Transfer,2,10.5
+Livestock,Young (1-3),Adoption,5,38.5
+Livestock,Young (1-3),Return to Owner,3,23.1
+Livestock,Young (1-3),Transfer,5,38.5
+Other,Adult (3-8),Adoption,81,14.9
+Other,Adult (3-8),Died,37,6.8
+Other,Adult (3-8),Euthanasia,335,61.8
+Other,Adult (3-8),Return to Owner,9,1.7
+Other,Adult (3-8),Transfer,80,14.8
+Other,Baby (under 1),Adoption,349,17.9
+Other,Baby (under 1),Died,163,8.3
+Other,Baby (under 1),Euthanasia,1007,51.5
+Other,Baby (under 1),Other,13,0.7
+Other,Baby (under 1),Return to Owner,7,0.4
+Other,Baby (under 1),Transfer,415,21.2
+Other,Senior (8+),Adoption,3,9.7
+Other,Senior (8+),Euthanasia,13,41.9
+Other,Senior (8+),Return to Owner,7,22.6
+Other,Senior (8+),Transfer,8,25.8
+Other,Unknown,Died,1,100.0
+Other,Young (1-3),Adoption,567,8.8
+Other,Young (1-3),Died,609,9.5
+Other,Young (1-3),Euthanasia,4541,70.7
+Other,Young (1-3),Other,8,0.1
+Other,Young (1-3),Return to Owner,52,0.8
+Other,Young (1-3),Transfer,643,10.0

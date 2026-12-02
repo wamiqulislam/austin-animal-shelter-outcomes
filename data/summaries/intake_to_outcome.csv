@@ -1,0 +1,41 @@
+Intake Type,Outcome Group,Visits
+Abandoned,Adoption,1203
+Abandoned,Died,12
+Abandoned,Euthanasia,12
+Abandoned,No outcome,36
+Abandoned,Other,2
+Abandoned,Return to Owner,187
+Abandoned,Transfer,458
+Euthanasia Request,Adoption,14
+Euthanasia Request,Died,5
+Euthanasia Request,Euthanasia,207
+Euthanasia Request,Return to Owner,5
+Euthanasia Request,Transfer,33
+Owner Surrender,Adoption,23482
+Owner Surrender,Died,247
+Owner Surrender,Euthanasia,900
+Owner Surrender,No outcome,220
+Owner Surrender,Other,19
+Owner Surrender,Return to Owner,1648
+Owner Surrender,Transfer,9034
+Public Assist,Adoption,1916
+Public Assist,Died,137
+Public Assist,Euthanasia,506
+Public Assist,No outcome,70
+Public Assist,Other,14
+Public Assist,Return to Owner,6496
+Public Assist,Transfer,1288
+Stray,Adoption,57317
+Stray,Died,1440
+Stray,Euthanasia,3527
+Stray,No outcome,675
+Stray,Other,112
+Stray,Return to Owner,18537
+Stray,Transfer,37538
+Wildlife,Adoption,8
+Wildlife,Died,696
+Wildlife,Euthanasia,5643
+Wildlife,No outcome,1
+Wildlife,Other,23
+Wildlife,Return to Owner,4
+Wildlife,Transfer,104

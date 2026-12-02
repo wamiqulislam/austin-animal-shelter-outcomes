@@ -1,0 +1,31 @@
+Condition Group,Animal Type,Visits,Median_Stay_Days,Adoption_Percent
+Aged,Cat,77,3.8,26.0
+Aged,Dog,445,2.0,22.7
+Aged,Other,3,0.0,0.0
+Injured,Bird,249,0.6,10.0
+Injured,Cat,4306,4.9,32.5
+Injured,Dog,4912,7.2,37.8
+Injured,Livestock,2,6.8,0.0
+Injured,Other,1213,0.1,0.5
+Medical,Cat,238,5.8,32.4
+Medical,Dog,439,7.9,49.9
+Medical,Other,10,1.4,30.0
+Normal,Bird,602,6.2,49.2
+Normal,Cat,56722,8.1,56.1
+Normal,Dog,83331,6.0,52.0
+Normal,Livestock,27,35.8,59.3
+Normal,Other,5688,0.8,17.1
+Nursing or Newborn,Bird,1,0.5,0.0
+Nursing or Newborn,Cat,4014,0.4,25.5
+Nursing or Newborn,Dog,1802,9.3,37.1
+Nursing or Newborn,Livestock,1,18.1,100.0
+Nursing or Newborn,Other,131,0.6,3.1
+Other,Bird,8,0.1,12.5
+Other,Cat,262,7.2,34.0
+Other,Dog,332,9.4,42.8
+Other,Other,26,3.6,7.7
+Sick,Bird,17,0.4,5.9
+Sick,Cat,3280,4.1,31.0
+Sick,Dog,2756,3.6,29.5
+Sick,Livestock,3,0.0,0.0
+Sick,Other,1877,0.1,0.8
