@@ -1,0 +1,7 @@
+check,pit_bull_labelled_median,other_median,ratio
+Any 'Pit Bull' mention (main definition),28.3,8.13,3.48
+First-listed breed only (EDA definition),29.16,8.18,3.57
+Excluding foster-subtype adoptions,19.47,6.78,2.87
+Intake 2014-2019 only,23.31,6.42,3.63
+Intake 2021-2024 only,35.25,13.9,2.54
+Adults 3-8 only,55.09,12.1,4.55

@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# local backups and environment
+backup/
+
+# local working files
+PROJECT_PROGRESS.md
+deliverables/validation_report.md
+deliverables/presentation_guide.md
+deliverables/Project_Study_Guide.docx
+scripts/build_*.py
+figures/slides/
+~$*

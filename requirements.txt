@@ -1,3 +1,14 @@
-pandas
-plotly
-ipykernel
+# Analysis
+pandas>=3.0
+numpy>=2.4
+scipy>=1.18
+matplotlib>=3.11
+seaborn>=0.13
+plotly>=7.0
+kaleido>=1.5          # static export of Plotly figures (needs Chrome/Chromium)
+
+# Notebooks
+jupyter>=1.1
+ipykernel>=7.3
+nbformat>=5.11
+nbconvert>=7.17

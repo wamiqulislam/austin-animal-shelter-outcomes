@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="936pt" height="417.6pt" viewBox="0 0 936 417.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T17:34:14.542441</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 417.6 
+L 936 417.6 
+L 936 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 65.52 367.488 
+L 907.92 367.488 
+L 907.92 83.52 
+L 65.52 83.52 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="65.52" y="378.268273" transform="rotate(-0 65.52 378.268273)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="234" y="378.268273" transform="rotate(-0 234 378.268273)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="402.48" y="378.268273" transform="rotate(-0 402.48 378.268273)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="570.96" y="378.268273" transform="rotate(-0 570.96 378.268273)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="739.44" y="378.268273" transform="rotate(-0 739.44 378.268273)">80</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="907.92" y="378.268273" transform="rotate(-0 907.92 378.268273)">100</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="486.72" y="392.257609" transform="rotate(-0 486.72 392.257609)">% of finished dog visits, sorted from longest stay</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 65.52 367.488 
+L 907.92 367.488 
+" clip-path="url(#p9dfe0ec2ee)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: end; fill: #5c5c5c" x="62.02" y="371.128137" transform="rotate(-0 62.02 371.128137)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 65.52 310.6944 
+L 907.92 310.6944 
+" clip-path="url(#p9dfe0ec2ee)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: end; fill: #5c5c5c" x="62.02" y="314.334537" transform="rotate(-0 62.02 314.334537)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 65.52 253.9008 
+L 907.92 253.9008 
+" clip-path="url(#p9dfe0ec2ee)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: end; fill: #5c5c5c" x="62.02" y="257.540937" transform="rotate(-0 62.02 257.540937)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 65.52 197.1072 
+L 907.92 197.1072 
+" clip-path="url(#p9dfe0ec2ee)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14"/>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: end; fill: #5c5c5c" x="62.02" y="200.747337" transform="rotate(-0 62.02 200.747337)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 65.52 140.3136 
+L 907.92 140.3136 
+" clip-path="url(#p9dfe0ec2ee)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: end; fill: #5c5c5c" x="62.02" y="143.953737" transform="rotate(-0 62.02 143.953737)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_17">
+      <path d="M 65.52 83.52 
+L 907.92 83.52 
+" clip-path="url(#p9dfe0ec2ee)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: end; fill: #5c5c5c" x="62.02" y="87.160137" transform="rotate(-0 62.02 87.160137)">100</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="39.377344" y="225.504" transform="rotate(-90 39.377344 225.504)">Cumulative % of dog visit-days</text>
+    </g>
+   </g>
+   <g id="line2d_19">
+    <path d="M 65.52 367.488 
+L 907.92 83.52 
+" clip-path="url(#p9dfe0ec2ee)" style="fill: none; stroke: #d9d9d9; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 65.528424 367.212551 
+L 67.634424 345.085764 
+L 69.748848 331.520613 
+L 71.854848 320.54809 
+L 73.969272 311.22826 
+L 76.083696 303.115294 
+L 78.189696 295.919545 
+L 80.30412 289.391121 
+L 82.418544 283.390877 
+L 84.524544 277.870539 
+L 86.638968 272.759115 
+L 88.744968 267.996972 
+L 90.859392 263.513117 
+L 95.079816 255.297923 
+L 99.308664 247.914755 
+L 103.529088 241.221629 
+L 107.749512 235.059523 
+L 111.969936 229.351766 
+L 116.198784 224.027366 
+L 120.419208 219.035209 
+L 124.639632 214.332699 
+L 128.860056 209.877241 
+L 135.194904 203.601548 
+L 141.529752 197.768845 
+L 147.8646 192.330858 
+L 154.199448 187.25919 
+L 160.534296 182.55384 
+L 166.869144 178.166534 
+L 173.203992 174.063197 
+L 179.530416 170.21827 
+L 185.865264 166.623235 
+L 192.200112 163.238337 
+L 200.649384 159.012893 
+L 209.090232 155.099814 
+L 217.539504 151.473542 
+L 225.980352 148.136918 
+L 234.429624 145.064385 
+L 242.870472 142.216186 
+L 251.319744 139.566764 
+L 261.875016 136.519788 
+L 272.430288 133.717023 
+L 282.977136 131.132915 
+L 295.646832 128.279036 
+L 310.422528 125.246258 
+L 325.206648 122.463372 
+L 344.211192 119.155144 
+L 365.321736 115.792963 
+L 388.546704 112.433622 
+L 415.992096 108.869823 
+L 434.99664 106.657713 
+L 460.327608 103.894704 
+L 496.222272 100.390539 
+L 513.112392 98.919585 
+L 557.447904 95.31887 
+L 574.338024 94.094968 
+L 633.457656 90.153492 
+L 669.343896 87.989656 
+L 698.895288 86.569816 
+L 730.569528 85.479379 
+L 753.794496 84.84897 
+L 793.909584 84.13905 
+L 831.910248 83.676182 
+L 876.24576 83.545557 
+L 907.92 83.52 
+L 907.92 83.52 
+" clip-path="url(#p9dfe0ec2ee)" style="fill: none; stroke: #257de0; stroke-width: 2.6; stroke-linecap: square"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 65.52 367.488 
+L 65.52 83.52 
+" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 65.52 367.488 
+L 907.92 367.488 
+" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: start; fill: #9c9c9c" x="587.808" y="205.62624" transform="rotate(-0 587.808 205.62624)">if every visit lasted equally long</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 205.774945 258.08443 
+Q 157.682293 246.849401 109.589641 235.614372 
+" style="fill: none; stroke: #d6457f; stroke-linecap: round"/>
+   </g>
+   <g id="text_16">
+    <g id="patch_6">
+     <path d="M 181.961 287.248552 
+L 356.376469 287.248552 
+L 356.376469 258.539431 
+L 181.961 258.539431 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Segoe UI'; fill: #d6457f" transform="translate(183.456 269.438039)">Longest 5% of visits (≥ 87 days)</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Segoe UI'; fill: #d6457f" transform="translate(183.456 282.2976)">= 46.6% of all dog visit-days</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 118.73422 324.300554 
+Q 97.300033 318.061165 75.865846 311.821776 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <g id="patch_8">
+     <path d="M 97.696 337.167309 
+L 185.891625 337.167309 
+L 185.891625 324.858871 
+L 97.696 324.858871 
+z
+" style="fill: #ffffff"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: start; fill: #5c5c5c" x="99.216" y="333.41184" transform="rotate(-0 99.216 333.41184)">longest 1% → 19.8%</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 204.735759 195.891334 
+Q 178.242772 193.466672 151.749784 191.042011 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.5px; font-family: 'Segoe UI'; text-anchor: start; fill: #5c5c5c" x="208.728" y="202.78656" transform="rotate(-0 208.728 202.78656)">longest 10% → 62.2%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #191919" transform="translate(402.48 290.178253)">Who are they?  85% were eventually adopted.</text>
+    <text style="font-size: 10.5px; font-family: 'Segoe UI'; fill: #191919" transform="translate(402.48 305.01504)">Pit Bull-labelled dogs: 17% of all dog visits, but 40% of the longest 5%.</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m86887e0515" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p9dfe0ec2ee)">
+     <use xlink:href="#m86887e0515" x="73.944" y="311.262336" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m7ec9e5fdf4" d="M 0 4.1833 
+C 1.109424 4.1833 2.173559 3.742521 2.95804 2.95804 
+C 3.742521 2.173559 4.1833 1.109424 4.1833 0 
+C 4.1833 -1.109424 3.742521 -2.173559 2.95804 -2.95804 
+C 2.173559 -3.742521 1.109424 -4.1833 0 -4.1833 
+C -1.109424 -4.1833 -2.173559 -3.742521 -2.95804 -2.95804 
+C -3.742521 -2.173559 -4.1833 -1.109424 -4.1833 0 
+C -4.1833 1.109424 -3.742521 2.173559 -2.95804 2.95804 
+C -2.173559 3.742521 -1.109424 4.1833 0 4.1833 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p9dfe0ec2ee)">
+     <use xlink:href="#m7ec9e5fdf4" x="107.64" y="235.158912" style="fill: #d6457f; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <g clip-path="url(#p9dfe0ec2ee)">
+     <use xlink:href="#m86887e0515" x="149.76" y="190.859904" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Segoe UI'; text-anchor: start; fill: #191919" x="11.232" y="17.920484" transform="rotate(-0 11.232 17.920484)">The longest 5% of dog visits hold 46.6% of all the days dogs spent in shelter care</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #5c5c5c" x="11.232" y="42.604312" transform="rotate(-0 11.232 42.604312)">Concentration of elapsed visit-days, 94,017 finished dog visits, Oct 2013 – May 2025</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 8.3px; font-family: 'Segoe UI'; text-anchor: start; fill: #8a8a8a" x="11.232" y="410.635706" transform="rotate(-0 11.232 410.635706)">Source: Austin Animal Center intakes &amp; outcomes (City of Austin Open Data), Oct 2013 – May 2025. Analysis: project team.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9dfe0ec2ee">
+   <rect x="65.52" y="83.52" width="842.4" height="283.968"/>
+  </clipPath>
+ </defs>
+</svg>
