@@ -18,9 +18,9 @@ The data shows patterns and not causes. The breed label is typed by shelter staf
 |---|---|
 | Muhammad Ahmad Amin | Data cleaning |
 | Hamna Siddiqui | Integration, transformation and data reduction |
-| Syeda Frozish Batool | Exploratory analysis |
-| Syed Wamiq Ul Islam | Exploratory analysis, finding and testing the insights, final charts |
-| Syed Ali Rizwi | Actionable insights, presentation and report |
+| Syeda Frozish Batool | Exploratory data analysis (EDA) |
+| Syed Wamiq Ul Islam | Finding and testing the insights, explanatory analysis and final charts, actionable insights |
+| Syed Ali Rizwi | Helped with the final charts, the report and the presentation |
 
 Instructor: Dr. Gibrail Islam
 
