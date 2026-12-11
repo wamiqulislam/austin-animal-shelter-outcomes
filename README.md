@@ -1,78 +1,63 @@
-# Beyond Adoption — Austin Animal Center (Oct 2013 – May 2025)
+# Beyond Adoption: Austin Animal Center
 
-Data visualization project on the City of Austin's open **Austin Animal Center Intakes** and **Outcomes** datasets.
-The two tables are cleaned, joined into 173,776 shelter visits (156,287 animals), reduced, explored and turned into
-an explanatory story.
+This is our Data Visualization project. We used the open intake and outcome records of Austin Animal Center (October 2013 to May 2025). We cleaned the two tables, joined them into 173,776 visits by 156,287 animals, made the data smaller, explored it and made the final charts.
 
-**Main question:** Since 2014, how has the time animals wait for a new home changed, who carries most of that waiting,
-and does adoption reliably end the shelter journey?
+**Main question:** Since 2014, how has the time animals wait for a new home changed, who carries most of that waiting, and does adoption reliably end the shelter journey?
 
-**Three insights**
+**What we found**
 
-1. **Slower, not busier.** Dog intakes fell 52.5 % from 2019 to 2024, yet the median days to adoption rose from 7.2
-   (2019 cohort) to 27.1 (2023); re-weighting to the 2019 intake mix does not explain it.
-2. **Waiting is concentrated.** The longest 5 % of dog visits hold 46.6 % of all dog visit-days; Pit Bull-labelled dogs
-   wait longer than other dogs in every age group.
-3. **Adoption is not always the end.** 15.0 % of adopted dogs and 5.4 % of adopted cats re-enter within a year, most
-   within the first month.
+1. Fewer dogs arrive but they wait longer. Dog intakes fell by 52.5% from 2019 to 2024, but the median wait for adoption went from 7 days (2019) to 27 days (2023). In 2024 it was 18 days.
+2. The waiting is not shared equally. The longest 5% of dog visits hold 46.6% of all dog days, and Pit Bull-labelled dogs wait longer than other dogs in every age group.
+3. Adoption is not always the end. 15.0% of adopted dogs and 5.4% of adopted cats come back within a year, most of them in the first month.
 
-All findings are associations; breed labels are staff-assigned, not genetic.
+The data shows patterns and not causes. The breed label is typed by shelter staff and is not a genetic test.
 
 ## Group members
 
-Muhammad Ahmad Amin · Syed Wamiq Ul Islam · Syeda Frozish Batool · Hamna Siddiqui · Syed Ali Rizwi
-
-## Deliverables
-
-| File | What it is |
+| Name | Main work |
 |---|---|
-| `deliverables/Austin_Shelter_Final_Presentation.pptx` | 6-slide editable deck with speaker notes (preview: `…_preview.pdf`) |
-| `deliverables/Austin_Shelter_Technical_Report.docx` / `.pdf` | 18-page technical report |
-| `deliverables/insights_and_narrative.md` | Main question, follow-ups, insights, narrative, recommendations |
-| `figures/explanatory/` | 8 final figures (PNG + SVG) and static captures of the interactives |
-| `figures/interactive/` | 3 interactive Plotly charts (self-contained HTML, work offline) |
-| `figures/eda_*.png` | 15 exploratory charts |
+| Muhammad Ahmad Amin | Data cleaning |
+| Hamna Siddiqui | Integration, transformation and data reduction |
+| Syeda Frozish Batool | Exploratory analysis |
+| Syed Wamiq Ul Islam | Exploratory analysis, finding and testing the insights, final charts |
+| Syed Ali Rizwi | Actionable insights, presentation and report |
 
-## Repository structure
+Instructor: Dr. Gibrail Islam
 
-```
-data/raw/            original CSV downloads (never modified)
-data/cleaned/        cleaned intakes and outcomes
-data/processed/      integrated, transformed, reduced visit tables and the 10 % sample
-data/summaries/      aggregates, focused_*.csv tables and key_numbers.json (single source of reported numbers)
-notebooks/           cleaning → integration → transformation → reduction → eda → focused_analysis → explanatory
-scripts/             analysis_utils.py (loading, definitions, statistics) and viz_style.py (chart style)
-figures/             eda, explanatory and interactive charts
-deliverables/        presentation, report and narrative
-```
+## Files
 
-## Setup
+| Folder or file | What is inside |
+|---|---|
+| `data/raw/` | The original CSV files, never changed |
+| `data/cleaned/` | Cleaned intakes and outcomes |
+| `data/processed/` | Joined, transformed and reduced visits and the 10% sample |
+| `data/summaries/` | Small result tables used by the charts and the report |
+| `notebooks/` | All steps of the project |
+| `scripts/` | Functions and chart style used by the last two notebooks |
+| `figures/` | EDA charts, final charts (`explanatory`) and interactive charts (`interactive`) |
+| `deliverables/` | Presentation, technical report and the insights |
+
+The interactive charts are HTML files. Open them in any browser, they also work without internet.
+
+## How to run
+
+Install the packages (PowerShell):
 
 ```powershell
-python -m venv .venv --system-site-packages
+python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
-.venv\Scripts\python -m ipykernel install --sys-prefix --name austin-venv
 ```
 
-`kaleido` needs Chrome or Chromium for static Plotly export.
+Then run the notebooks in this order:
 
-## Run order
-
-1. `notebooks/cleaning.ipynb`, `integration.ipynb`, `transformation.ipynb`, `reduction.ipynb`, `eda.ipynb`
-2. `notebooks/focused_analysis.ipynb` — writes `data/summaries/focused_*.csv` and `key_numbers.json`
-3. `notebooks/explanatory.ipynb` — final figures and interactive HTML
-
-To execute a notebook from the command line with the project kernel (bash):
-
-```bash
-cd notebooks && JUPYTER_PATH=../.venv/share/jupyter ../.venv/Scripts/python -m jupyter nbconvert --to notebook \
-  --execute --inplace --ExecutePreprocessor.kernel_name=austin-venv focused_analysis.ipynb
-```
-
-To view the interactive charts, open the HTML files in `figures/interactive/` in any browser (no internet needed).
+1. `cleaning.ipynb`
+2. `integration.ipynb`
+3. `transformation.ipynb`
+4. `reduction.ipynb`
+5. `eda.ipynb`
+6. `focused_analysis.ipynb`
+7. `explanatory.ipynb` (needs Chrome to save pictures of the interactive charts)
 
 ## Data source
 
-City of Austin Open Data Portal — *Austin Animal Center Intakes* and *Austin Animal Center Outcomes*, extract covering
-1 Oct 2013 – 5 May 2025. Animal names and found addresses are removed from the analysis tables; only aggregates are
-published.
+City of Austin Open Data Portal, Austin Animal Center Intakes and Austin Animal Center Outcomes, 1 October 2013 to 5 May 2025. We removed animal names and street addresses from the tables we use for the analysis.

@@ -1,26 +1,25 @@
-"""One visual identity for every explanatory figure (matplotlib) and interactive chart (plotly).
+"""Colours, fonts and small helpers used by all final charts (matplotlib and plotly).
 
-Palette checked with a colour-vision-deficiency validator: blue/orange/magenta pass all-pairs separation;
-the outcome set (aqua, violet, yellow) passes all-pairs; light colours are always paired with direct labels.
+The colours were checked for colour blindness. Light colours always get a text label on the chart.
 """
 from pathlib import Path
 
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 
-# ---- palette -----------------------------------------------------------------------------------------------
-DOG = "#257de0"          # dogs (blue) - same as the EDA notebook
-CAT = "#f47230"          # cats (orange) - same as the EDA notebook
-FOCUS = "#d6457f"        # Pit Bull-labelled subgroup (magenta accent)
-CONTEXT = "#9c9c9c"      # comparison / context marks
+# colours
+DOG = "#257de0"          # dogs, same blue as in the EDA
+CAT = "#f47230"          # cats, same orange as in the EDA
+FOCUS = "#d6457f"        # Pit Bull-labelled dogs
+CONTEXT = "#9c9c9c"      # groups we compare with
 CONTEXT_LIGHT = "#d9d9d9"
-INK = "#191919"          # primary text
-INK_2 = "#5c5c5c"        # secondary text
+INK = "#191919"          # main text
+INK_2 = "#5c5c5c"        # smaller text
 GRID = "#e8e8e8"
 OUTCOME = {"Adoption": "#00b894", "Return to Owner": "#6a4ce2", "Transfer": "#f2a600", "Other exits": "#cfcfcf"}
 FONT = "Segoe UI"
 
-SOURCE = "Source: Austin Animal Center intakes & outcomes (City of Austin Open Data), Oct 2013 – May 2025. Analysis: project team."
+SOURCE = "Source: Austin Animal Center intakes and outcomes, City of Austin Open Data, Oct 2013 to May 2025"
 
 
 def apply():
@@ -39,7 +38,7 @@ def apply():
 
 
 def headline(fig, title, subtitle=None, y=0.985):
-    """Left-aligned takeaway title + grey subtitle, placed in figure coordinates."""
+    """Big title on the left with a grey line under it."""
     fig.text(0.012, y, title, ha="left", va="top", fontsize=15.5, fontweight="bold", color=INK)
     if subtitle:
         fig.text(0.012, y - 0.065 * (6.0 / fig.get_figheight()), subtitle, ha="left", va="top", fontsize=11, color=INK_2)
@@ -68,7 +67,7 @@ def save(fig, name, out_dir):
     return out_dir / f"{name}.png"
 
 
-# ---- plotly template --------------------------------------------------------------------------------------
+# same look for the plotly charts
 def plotly_layout(title, subtitle=""):
     t = f"<b>{title}</b>" + (f"<br><span style='font-size:13px;color:{INK_2}'>{subtitle}</span>" if subtitle else "")
     return dict(

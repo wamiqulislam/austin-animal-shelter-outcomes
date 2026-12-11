@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-11T17:34:08.991506</dc:date>
+    <dc:date>2026-12-11T21:00:11.044123</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 17.004 63.833538 17.004 74.352923
 L 17.004 179.546769 
 Q 17.004 190.066154 23.1192 190.066154 
 z
-" clip-path="url(#pc2117f99f0)" style="fill: #f3f3f3"/>
+" clip-path="url(#pf8d5c4b28f)" style="fill: #f3f3f3"/>
    </g>
    <g id="patch_3">
     <path d="M 175.9992 190.066154 
@@ -53,7 +53,7 @@ Q 169.884 63.833538 169.884 74.352923
 L 169.884 179.546769 
 Q 169.884 190.066154 175.9992 190.066154 
 z
-" clip-path="url(#pc2117f99f0)" style="fill: #eef4fc"/>
+" clip-path="url(#pf8d5c4b28f)" style="fill: #eef4fc"/>
    </g>
    <g id="patch_4">
     <path d="M 328.8792 190.066154 
@@ -66,7 +66,7 @@ Q 322.764 63.833538 322.764 74.352923
 L 322.764 179.546769 
 Q 322.764 190.066154 328.8792 190.066154 
 z
-" clip-path="url(#pc2117f99f0)" style="fill: #eef4fc"/>
+" clip-path="url(#pf8d5c4b28f)" style="fill: #eef4fc"/>
    </g>
    <g id="patch_5">
     <path d="M 481.7592 190.066154 
@@ -79,7 +79,7 @@ Q 475.644 63.833538 475.644 74.352923
 L 475.644 179.546769 
 Q 475.644 190.066154 481.7592 190.066154 
 z
-" clip-path="url(#pc2117f99f0)" style="fill: #eef4fc"/>
+" clip-path="url(#pf8d5c4b28f)" style="fill: #eef4fc"/>
    </g>
    <g id="patch_6">
     <path d="M 634.6392 190.066154 
@@ -92,7 +92,7 @@ Q 628.524 63.833538 628.524 74.352923
 L 628.524 179.546769 
 Q 628.524 190.066154 634.6392 190.066154 
 z
-" clip-path="url(#pc2117f99f0)" style="fill: #eef4fc"/>
+" clip-path="url(#pf8d5c4b28f)" style="fill: #eef4fc"/>
    </g>
    <g id="patch_7">
     <path d="M 787.5192 190.066154 
@@ -105,18 +105,18 @@ Q 781.404 63.833538 781.404 74.352923
 L 781.404 179.546769 
 Q 781.404 190.066154 787.5192 190.066154 
 z
-" clip-path="url(#pc2117f99f0)" style="fill: #f3f3f3"/>
+" clip-path="url(#pf8d5c4b28f)" style="fill: #f3f3f3"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 12.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #191919" x="84.2712" y="85.554107" transform="rotate(-0 84.2712 85.554107)">Raw data</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(38.475106 131.561699)">Intakes 173,812 × 12</text>
-    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(31.518856 144.108476)">Outcomes 173,775 × 12</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(38.25245 131.561699)">Intakes 173,812 rows</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(31.2962 144.108476)">Outcomes 173,775 rows</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(64.01745 222.13863)">2 CSV files</text>
-    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(43.116075 231.736302)">Oct 2013 – May 2025</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(29.328262 221.623005)">2 CSV files, 12 columns each</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(41.246762 231.736302)">Oct 2013 to May 2025</text>
    </g>
    <g id="patch_8">
     <path d="M 155.065912 126.949846 
@@ -154,11 +154,11 @@ z
    </g>
    <g id="text_8">
     <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(360.64995 131.514824)">173,776 visits</text>
-    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(352.090575 144.814726)">99.42 % matched</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(353.460106 144.814726)">99.42% matched</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(329.237638 221.131443)">time-ordered match per animal</text>
-    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(340.640512 231.89099)">(merge_asof + same-day)</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(334.703262 221.108068)">matched by animal and time</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(334.477762 231.89099)">(merge_asof, then same day)</text>
    </g>
    <g id="patch_10">
     <path d="M 460.825912 126.949846 
@@ -174,11 +174,12 @@ z
     <text style="font-weight: 700; font-size: 12.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #257de0" x="542.9112" y="85.627349" transform="rotate(-0 542.9112 85.627349)">Transformation</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 10px; font-family: 'Segoe UI'; text-anchor: middle; fill: #191919" x="542.9112" y="137.77376" transform="rotate(-0 542.9112 137.77376)">173,776 × 35</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(513.882294 131.439043)">173,776 rows</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(517.612763 144.814726)">35 columns</text>
    </g>
    <g id="text_12">
     <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(496.26845 221.154818)">groups, flags, date parts</text>
-    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(487.167325 231.867615)">names &amp; addresses dropped</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(483.368888 231.867615)">names and addresses dropped</text>
    </g>
    <g id="patch_11">
     <path d="M 613.705912 126.949846 
@@ -194,13 +195,12 @@ z
     <text style="font-weight: 700; font-size: 12.5px; font-family: 'Segoe UI'; text-anchor: middle; fill: #257de0" x="695.7912" y="85.554107" transform="rotate(-0 695.7912 85.554107)">Reduction</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(640.266981 124.694951)">28 cols, −88.5 % memory</text>
-    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(645.460731 137.364385)">593-row monthly table</text>
-    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(647.12245 150.113506)">10 % stratified sample</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(670.492762 132.147637)">28 columns</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(653.4037 143.699101)">88.5% less memory</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(648.969012 221.108068)">aggregation + sampling</text>
-    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(652.200262 231.867615)">(shares within 0.01 pp)</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(649.1072 221.108068)">593 monthly rows and a</text>
+    <text style="font-size: 8.8px; font-family: 'Segoe UI'; fill: #5c5c5c" transform="translate(654.167887 231.914365)">10% stratified sample</text>
    </g>
    <g id="patch_12">
     <path d="M 766.585912 126.949846 
@@ -218,21 +218,21 @@ z
    <g id="text_17">
     <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(817.080575 125.810576)">EDA: 15 charts</text>
     <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(800.711044 137.444072)">4 follow-up questions</text>
-    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(798.287606 151.149443)">7 charts + 3 interactive</text>
+    <text style="font-size: 10px; font-family: 'Segoe UI'; fill: #191919" transform="translate(801.993075 150.565849)">8 charts, 3 interactive</text>
    </g>
    <g id="text_18">
     <text style="font-size: 8.8px; font-family: 'Segoe UI'; text-anchor: middle; fill: #5c5c5c" x="848.6712" y="227.506716" transform="rotate(-0 848.6712 227.506716)">full data for final numbers</text>
    </g>
   </g>
   <g id="text_19">
-   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Segoe UI'; text-anchor: start; fill: #191919" x="11.232" y="16.802844" transform="rotate(-0 11.232 16.802844)">From two raw tables to one visit-level dataset</text>
+   <text style="font-weight: 700; font-size: 15.5px; font-family: 'Segoe UI'; text-anchor: start; fill: #191919" x="11.232" y="16.984484" transform="rotate(-0 11.232 16.984484)">From two raw tables to one table of visits</text>
   </g>
   <g id="text_20">
-   <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #5c5c5c" x="11.232" y="41.668313" transform="rotate(-0 11.232 41.668313)">Row counts at each stage of the pipeline (notebooks in /notebooks)</text>
+   <text style="font-size: 11px; font-family: 'Segoe UI'; text-anchor: start; fill: #5c5c5c" x="11.232" y="41.668313" transform="rotate(-0 11.232 41.668313)">Row counts at each step of the project</text>
   </g>
  </g>
  <defs>
-  <clipPath id="pc2117f99f0">
+  <clipPath id="pf8d5c4b28f">
    <rect x="9.36" y="55.944" width="917.28" height="205.128"/>
   </clipPath>
  </defs>
