@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Austin Animal Center - interactive charts</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; color: #1b2a3a; line-height: 1.5; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  p.sub { color: #555; margin-top: 0; }
+  a.card { display: block; border: 1px solid #d6dde5; border-radius: 8px; padding: 14px 18px; margin: 14px 0; text-decoration: none; color: inherit; }
+  a.card:hover { border-color: #1f6fd1; background: #f4f8fd; }
+  a.card b { color: #1f6fd1; font-size: 17px; }
+  footer { margin-top: 36px; font-size: 13px; color: #666; }
+</style>
+</head>
+<body>
+<h1>How long do dogs wait for adoption?</h1>
+<p class="sub">Interactive charts for our Data Visualization project on Austin Animal Center data (October 2013 to May 2025). Group 2, SEECS, NUST.</p>
+
+<a class="card" href="figures/interactive/I1_trends_explorer.html">
+  <b>Trends explorer</b><br>
+  Dogs and cats by intake year. Use the menu to pick the measure: median days to adoption, share leaving within 30 days, 90th percentile stay, adoption rate, adoptions or intakes.
+</a>
+<a class="card" href="figures/interactive/I2_subgroup_explorer.html">
+  <b>Subgroup explorer</b><br>
+  Median days to adoption and share returned within a year, by breed label and age group. Use the menu to pick the period and hover over a bubble for exact numbers.
+</a>
+<a class="card" href="figures/interactive/I3_reentry_explorer.html">
+  <b>Return explorer</b><br>
+  Share of adopted animals back at the shelter by days since adoption. Use the menu to compare dogs and cats, dogs by age, or dogs by breed label.
+</a>
+
+<footer>Data: Austin Animal Center Intakes and Outcomes, City of Austin Open Data Portal. Code and notebooks: <a href="https://github.com/wamiqulislam/austin-animal-shelter-outcomes">github.com/wamiqulislam/austin-animal-shelter-outcomes</a></footer>
+</body>
+</html>

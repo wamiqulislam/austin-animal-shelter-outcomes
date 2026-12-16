@@ -37,7 +37,7 @@ Instructor: Dr. Gibrail Islam
 | `figures/` | EDA charts, final charts (`explanatory`) and interactive charts (`interactive`) |
 | `deliverables/` | Presentation, technical report and the insights |
 
-The interactive charts are HTML files. Open them in any browser, they also work without internet.
+The interactive charts are HTML files. Open them in any browser, they also work without internet. They are also online at https://wamiqulislam.github.io/austin-animal-shelter-outcomes/
 
 ## How to run
 
