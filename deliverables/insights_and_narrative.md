@@ -57,10 +57,12 @@ The shelter takes in about half as many dogs as in 2019, but each adopted dog wa
 
 ## What the shelter can do
 
-1. Publish the median wait and the share of dogs that leave within 30 days next to the adoption rate.
-2. When a dog has waited about 30 days, start promotion or look for a foster home. Dogs aged 1 to 8 with a Pit Bull label need this most. The shelter can also test adoption profiles without a breed label.
-3. Call adopters in the first month and offer help, because most returns happen then.
-4. Record the reason for a return, the days in foster care and the free space, so the cause of the longer wait can be studied.
+1. Act early to prevent long stays. If a dog is still waiting after 30 days, try to place it with a foster family for a while. The longest 5% of dog stays hold 47% of all dog days.
+2. Help older dogs get noticed. Other dogs wait 6 days under 1 year and 18 days at 8 and older, and Pit Bull-labelled dogs aged 8 and older wait 85 days. Show dogs aged 3 and older first on the website and at adoption events, and try a lower adoption fee for dogs aged 8 and older.
+3. Give Pit Bull-labelled dogs better exposure. Their profiles should show each dog's behaviour and good qualities, because the label is often only a guess.
+4. Help adopters keep their pets. About 60% of first-year returns happen in the first 30 days, so contact adopters on days 3, 14 and 30 and offer free training and behaviour help.
+
+These are suggestions based on patterns, not proven causes, so the shelter should try them on a small group first.
 
 ## Limits
 
